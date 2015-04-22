@@ -8,7 +8,7 @@ The original ODE model is nonlinear system with three independent variables.
  + I, Population of infected people. 
  + R, Population of recovered people. 
 
-![](https://lh6.googleusercontent.com/3CBe546pAlmzCT9XwCKisaAX5OoHPeqm-HM1HAwBKTc=w653-h187-p-no)  
+![](https://lh4.googleusercontent.com/-lxBJObfRIvU/VMwnyLM3ZBI/AAAAAAAAEo0/oA5raFc2lvY/w417-h590-no/SIR.png)  
 
 
 ## The AB Simulation
